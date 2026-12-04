@@ -1,1 +1,2 @@
 # dis-branch
+pro symdė.
